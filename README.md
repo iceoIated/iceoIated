@@ -43,7 +43,6 @@
 
 <p align="center">
   <a href="https://iceolated.atabook.org/"><img src="https://i.postimg.cc/L8H6jBjB/boo.png" width="130" alt="Atabook"></a>&nbsp;
-  <a href="https://guns.lol/marsiify"><img src="https://i.postimg.cc/7Y1ZCQJt/gun.png" width="130" alt="guns.lol"></a>
 </p>
 
 <div align="center">
