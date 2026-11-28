@@ -20,7 +20,7 @@
 </p>
 
 <p align="right">
-  <img src="https://i.postimg.cc/JnnWhpVd/image.png" width="220" height="200" align="right">
+  <img src="https://i.postimg.cc/JnnWhpVd/image.png" width="220" height="auto" align="right">
 </p>
 
 <div align="center">
