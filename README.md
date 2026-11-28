@@ -31,19 +31,15 @@
 
 <br>
 
-<div align="center">
-
-  <table>
-    <tr>
-      <td align="center">
-        $$\text{\color{#943442}{mars ₒᵤ kumo}}$$ ⋆  8𝖳𝖤𝖤𝖭 、 PH/ENG ⋆₊ <br>
+<table align="center">
+  <tr>
+    <td align="center">
+      $$\text{\color{#943442}{mars ₒᵤ kumo}}$$ ⋆  8𝖳𝖤𝖤𝖭 、 PH/ENG ⋆₊ <br>
       ㅤ $$\text{\color{#943442}{‧₊ a𝗇𝗒 𝗉𝗋𝗈𝗇𝗈𝗎𝗇𝗌  ˖  𝗂𝗇𝗍/𝖼+𝗁 is enc!!}}$$ <br>
-        ㅤusually offtabbed, $$\text{\color{#943442}{w2i!}}$$
-      </td>
-    </tr>
-  </table>
-
-</div>
+      ㅤusually offtabbed, $$\text{\color{#943442}{w2i!}}$$
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://iceolated.atabook.org/"><img src="https://i.postimg.cc/L8H6jBjB/boo.png" width="130" alt="Atabook"></a>&nbsp;
